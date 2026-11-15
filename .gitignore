@@ -1,0 +1,37 @@
+# PyCharm
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Seturi de date
+data/
+dataset/
+datasets/
+
+# Modele antrenate
+*.pth
+*.pt
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+
+# Rezultate
+outputs/
+outputs_*/
+
+# Imagini
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.dcm
+
+# Rapoarte
+*.xlsx
+*.csv
