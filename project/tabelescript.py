@@ -1,7 +1,7 @@
 from docx import Document
 import pandas as pd
 
-csv_file = r"outputs/reports/test_detailed_segmentation_features_report.csv"
+csv_file = r"../results/outputs/reports/test_detailed_segmentation_features_report.csv"
 
 df = pd.read_csv(csv_file)
 

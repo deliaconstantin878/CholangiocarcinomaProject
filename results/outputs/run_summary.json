@@ -1,0 +1,18 @@
+{
+  "classification": {
+    "accuracy": 0.9583333333333334,
+    "precision": 1.0,
+    "sensitivity": 0.9375,
+    "specificity": 0.9999999987499999,
+    "auc": 1.0,
+    "threshold": 0.8428066372871399,
+    "TN": 8,
+    "FP": 0,
+    "FN": 1,
+    "TP": 15
+  },
+  "segmentation": {
+    "dice": 0.7707622535526752,
+    "iou": 0.6403231844305992
+  }
+}

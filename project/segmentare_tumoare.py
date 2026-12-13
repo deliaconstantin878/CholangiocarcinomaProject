@@ -48,7 +48,7 @@ CANCER_IMAGES_DIR = DATA_DIR / "Cancer_EUS_images"
 CANCER_MASKS_DIR = DATA_DIR / "Cancer_EUS_masks"
 NORMAL_IMAGES_DIR = DATA_DIR / "Normal_EUS_images"
 
-OUTPUT_DIR = Path("outputs")
+OUTPUT_DIR = Path("../results/outputs")
 CHECKPOINT_DIR = OUTPUT_DIR / "checkpoints"
 REPORTS_DIR = OUTPUT_DIR / "reports"
 FIGURES_DIR = OUTPUT_DIR / "performance_figures"

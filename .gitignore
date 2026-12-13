@@ -35,3 +35,18 @@ outputs_*/
 # Rapoarte
 *.xlsx
 *.csv
+# Allow selected performance figures
+!results/
+!results/**/
+!results/**/figures/*.png
+!results/**/performance_figures/*.png
+!results/outputs_architectures/*.png
+
+# Keep sensitive and large files excluded
+checkpoints/
+tumor_contours_only/
+data/
+*.pth
+*.pt
+*.xlsx
+*.csv
